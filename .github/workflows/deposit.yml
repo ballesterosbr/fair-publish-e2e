@@ -1,0 +1,15 @@
+name: Deposit
+on:
+  release:
+    types: [published]
+permissions:
+  contents: write
+jobs:
+  deposit:
+    uses: ballesterosbr/fair-publish/.github/workflows/fair-deposit.yml@main
+    with:
+      dmp_path: dmp.json
+      sandbox: true
+      fair_publish_version: "0.1.0rc1"
+    secrets:
+      zenodo_token: ${{ secrets.ZENODO_TOKEN }}

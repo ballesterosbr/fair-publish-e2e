@@ -1,0 +1,124 @@
+{
+  "dmp": {
+    "title": "fair-publish end-to-end test plan",
+    "description": "A plan invented to test the fair-publish workflows on GitHub against the Zenodo sandbox. It describes no real data, and its only person is the fictitious researcher that ORCID keeps for tests.",
+    "created": "2026-12-30",
+    "modified": "2026-12-30",
+    "ethical_issues_exist": "no",
+    "language": "eng",
+    "dmp_id": {
+      "identifier": "https://github.com/ballesterosbr/fair-publish-e2e",
+      "type": "url"
+    },
+    "contact": {
+      "name": "Carberry, Josiah",
+      "mbox": "josiah.carberry@example.org",
+      "contact_id": {
+        "identifier": "https://orcid.org/0000-0002-1825-0097",
+        "type": "orcid"
+      }
+    },
+    "dataset": [
+      {
+        "title": "Synthetic sensor readings, test series A",
+        "description": "Invented hourly temperature and relative humidity readings from ten imaginary sensors over thirty days. The values were generated for a software test, describe no real place or event, and must not be used as data.",
+        "creator": [
+          {
+            "name": "Carberry, Josiah",
+            "mbox": "josiah.carberry@example.org",
+            "creator_id": {
+              "identifier": "https://orcid.org/0000-0002-1825-0097",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Brown University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/05gq02987",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "synthetic data",
+          "sensor readings",
+          "software test"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "dataset_id": {
+          "identifier": "synthetic-sensor-readings-a",
+          "type": "other"
+        },
+        "distribution": [
+          {
+            "title": "CSV file",
+            "format": [
+              "text/csv"
+            ],
+            "data_access": "open",
+            "access_url": "https://data.example.org/synthetic-sensor-readings-a",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/licenses/by/4.0/",
+                "start_date": "2026-12-30"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Synthetic sensor readings, test series B",
+        "description": "A second series of invented hourly temperature and relative humidity readings, from the same ten imaginary sensors over the following thirty days. Generated for a software test, it describes nothing real.",
+        "creator": [
+          {
+            "name": "Carberry, Josiah",
+            "mbox": "josiah.carberry@example.org",
+            "creator_id": {
+              "identifier": "https://orcid.org/0000-0002-1825-0097",
+              "type": "orcid"
+            },
+            "affiliation": [
+              {
+                "name": "Brown University",
+                "affiliation_id": {
+                  "identifier": "https://ror.org/05gq02987",
+                  "type": "ror"
+                }
+              }
+            ]
+          }
+        ],
+        "keyword": [
+          "synthetic data",
+          "sensor readings",
+          "software test"
+        ],
+        "personal_data": "no",
+        "sensitive_data": "no",
+        "dataset_id": {
+          "identifier": "synthetic-sensor-readings-b",
+          "type": "other"
+        },
+        "distribution": [
+          {
+            "title": "CSV file",
+            "format": [
+              "text/csv"
+            ],
+            "data_access": "open",
+            "access_url": "https://data.example.org/synthetic-sensor-readings-b",
+            "license": [
+              {
+                "license_ref": "https://creativecommons.org/publicdomain/zero/1.0/",
+                "start_date": "2026-12-30"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

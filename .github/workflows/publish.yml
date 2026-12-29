@@ -1,0 +1,19 @@
+name: Publish
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release whose drafts to publish, e.g. v1.0.0"
+        required: true
+permissions:
+  contents: write
+jobs:
+  publish:
+    uses: ballesterosbr/fair-publish/.github/workflows/fair-publish.yml@main
+    with:
+      dmp_path: dmp.json
+      release_tag: ${{ inputs.release_tag }}
+      sandbox: true
+      fair_publish_version: "0.1.0rc1"
+    secrets:
+      zenodo_token: ${{ secrets.ZENODO_TOKEN }}

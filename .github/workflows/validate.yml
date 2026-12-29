@@ -1,0 +1,14 @@
+name: Validate
+on:
+  push:
+    branches: [main]
+    paths: ["dmp.json"]
+  pull_request:
+    paths: ["dmp.json"]
+  workflow_dispatch:
+jobs:
+  validate:
+    uses: ballesterosbr/fair-publish/.github/workflows/fair-validate.yml@main
+    with:
+      dmp_path: dmp.json
+      fair_publish_version: "0.1.0rc1"
