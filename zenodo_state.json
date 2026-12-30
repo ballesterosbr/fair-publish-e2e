@@ -1,0 +1,12 @@
+{
+  "synthetic-sensor-readings-a": {
+    "record_id": "671940",
+    "policy_version": "e2e-1",
+    "plan_version": "v1.0.0"
+  },
+  "synthetic-sensor-readings-b": {
+    "record_id": "671942",
+    "policy_version": "e2e-1",
+    "plan_version": "v1.0.0"
+  }
+}
