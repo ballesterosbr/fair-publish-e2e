@@ -11,4 +11,4 @@ jobs:
     uses: ballesterosbr/fair-publish/.github/workflows/fair-validate.yml@main
     with:
       dmp_path: dmp.json
-      fair_publish_version: "0.1.0rc1"
+      fair_publish_version: "0.1.0rc2"

@@ -10,6 +10,6 @@ jobs:
     with:
       dmp_path: dmp.json
       sandbox: true
-      fair_publish_version: "0.1.0rc1"
+      fair_publish_version: "0.1.0rc2"
     secrets:
       zenodo_token: ${{ secrets.ZENODO_TOKEN }}
