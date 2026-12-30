@@ -19,10 +19,11 @@ The policy is not in this repository. The workflows read it from
 - Validate runs when `dmp.json` changes on `main`, and can be run by hand.
 - Deposit runs when a release is published. It creates one draft per dataset in
   the Zenodo sandbox, keeps the record each dataset received on the
-  `fair-publish-state` branch, and tags the release `deposited/<tag>`.
+  `fair-publish-state` branch, and adds the tag `deposited/<tag>` there.
 - Publish is run by hand for a release. It publishes each draft that still says
-  what was deposited, and tags the release `published/<tag>` once all of them
-  are public. A published record cannot be deleted, in the sandbox too.
+  what was deposited, and adds the tag `published/<tag>` on the same branch once
+  all of them are public. A published record cannot be deleted, in the sandbox
+  too.
 
 The secret `ZENODO_TOKEN` holds a token for the Zenodo sandbox, not for Zenodo.
 This repository is not enabled in the GitHub integration of Zenodo, and must not
